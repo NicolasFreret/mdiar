@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        textarea{
+            height: 500px;
+            width:10%;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <input value="Joe" disabled type="text" name="coucou"> <br>
+        <input required placeholder="Votre mdp" type="password" name="pwd"> <br>
+        <input placeholder="ton email" type="email" name="email"> <br>
+        <input placeholder="number" type="number" name="tel">
+        <p>Celib <input checked value="celib" type="radio" name="status"></p>
+        <p>pacse <input value="pasce" type="radio" name="status"></p>
+        <p>Marié <input value="marie" type="radio" name="status"></p>
+        <p>Lundi: <input value="monday" type="checkbox" name="day[]"></p>
+        <p>Mar: <input value="tues" type="checkbox" name="day[]"></p>
+        <p>Mer: <input value="wed" type="checkbox" name="day[]"></p>
+        <p>Jeu: <input value="thu" type="checkbox" name="day[]"></p>
+        <p>Ven: <input value="fri" type="checkbox" name="day[]"></p>
+        <input min="2026-12-07" type="date" name="date">
+        <textarea name="msg"></textarea>
+
+
+        <!-- p*5>input[type="checkbox"][name="day"] -->
+        <!-- <p>Celib1 <input checked value="celib" type="radio" name="statu"></p>
+        <p>pacse2 <input value="pasce" type="radio" name="statu"></p>
+        <p>Marié3 <input value="marie" type="radio" name="statu"></p> -->
+        <input type="submit">
+    </form>
+</body>
+</html>
+
+

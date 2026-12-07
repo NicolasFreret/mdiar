@@ -1,3 +1,7 @@
+<?php
+ echo 'test';
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -30,6 +34,8 @@
         <textarea name="msg"></textarea>
         <input type="submit">
     </form> -->
+    
+
 </body>
 </html>
 

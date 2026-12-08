@@ -4,7 +4,7 @@ Interface cri{
    public function loup():string;
 }
 
-class bddConnection{
+class bddConnection implements cri{
 
     private string $bdd;
     private string $host;
@@ -15,6 +15,9 @@ class bddConnection{
         
     }
 
+    public function loup():string {
+        return 'ldkslkdsl';
+    }
   
 
     public function connexion():PDO|string{
@@ -30,11 +33,4 @@ class bddConnection{
 
 
 
-class coucou extends bddConnection{
-    public function loup(){
-        return 'lkjlkljlj';
-    }
-}
-
-$class = new coucou();
-echo $class->test;
+$class = new bddConnection();

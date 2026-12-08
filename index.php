@@ -1,5 +1,14 @@
 <?php
-  require 'Model/crud.php';
+  if($_POST){
+    require 'Model/crud.php';
+    $crud = new crud();
+    $user = $crud->login(htmlspecialchars($_POST['email']), htmlentities($_POST['pwd']));
+    
+    if(count($user)!= 0){
+        print_r($user);
+    }
+  }
+  
 ?>
 
 <!DOCTYPE html>
@@ -34,7 +43,11 @@
         <textarea name="msg"></textarea>
         <input type="submit">
     </form> -->
-    
+    <form action="" method="POST">
+        <input type="email" name="email" required> <br>
+        <input type="password" name="pwd" required> <br>
+        <button>Se connecter</button>
+    </form>
 
 </body>
 </html>

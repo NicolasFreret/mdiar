@@ -57,7 +57,7 @@ session_start();
     
 
     <section class="bg-video">
-        <video poster="/mdiar/assets/img/festival-hero.webp" loop autoplay muted src="https://www.festivalbeauregard.com/media/video-beauregard-hero.mp4" fetchpriority="high"></video>
+        <video poster="/mdiar/assets/img/poster.jpg" loop autoplay muted src="/mdiar/assets/video/bg.mp4" fetchpriority="high"></video>
         <?= $form ?>
     </section>
 

@@ -1,5 +1,5 @@
 <?php
-  require 'Model/bddConnection.php';
+  require 'Model/crud.php';
 ?>
 
 <!DOCTYPE html>

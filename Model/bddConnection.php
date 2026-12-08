@@ -4,25 +4,25 @@ Interface cri{
    public function loup():string;
 }
 
-class bddConnection implements cri{
+class bddConnection{
 
-    private string $bdd;
+    private string $pass;
     private string $host;
     private string $user;
-    private string $bddName;
+    private string $bdd;
 
-    public function __construct(){
-        
+    public function __construct(string $bdd, string $host, string $user, string $pass){
+        $this->bdd = $bdd;
+        $this->host = $host;
+        $this->user = $user;
+        $this->pass = $pass;
     }
 
-    public function loup():string {
-        return 'ldkslkdsl';
-    }
   
 
     public function connexion():PDO|string{
        try {
-            return new PDO('mysql:host=localhost;dbname=test', $user, $pass);
+            return new PDO("mysql:host=".$this->host.";dbname=".$this->bdd, $this->user, $this->pass);
         } catch (PDOException $e) {
             echo 'probleme....';
         }
@@ -33,4 +33,4 @@ class bddConnection implements cri{
 
 
 
-$class = new bddConnection();
+

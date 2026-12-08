@@ -3,4 +3,3 @@ http://qgwznnrcyhdtie62flgwvhj1.62.171.190.162.sslip.io
 pass: KjmpCpuS7siyMZ/q
 user: mdiar_123456
 https://phpmyadmin.xyz-agency.com
-62.171.190.162:8632

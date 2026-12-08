@@ -9,7 +9,7 @@ session_start();
     if(count($user)!= 0 && !isset($_SESSION['user'])){
         $_SESSION['user'] = $user;
     }else{
-        header('location: http://127.0.0.1/?error=credentials');
+        header('location: http://127.0.0.1/mdiar/?error=credentials');
     }
   }
 
@@ -37,7 +37,7 @@ session_start();
   if(isset($_SESSION['user'])){
     $form = "<p class='connected'>
                 tu es connecté.e ".$_SESSION['user'][0]['prenom']."
-                <a href='http://127.0.0.1/?logout'>Déconnexion</a>
+                <a href='http://127.0.0.1/mdiar/?logout'>Déconnexion</a>
             </p>";
   }
   
@@ -57,7 +57,7 @@ session_start();
     
 
     <section class="bg-video">
-        <video poster="/assets/img/poster.jpg" loop autoplay muted src="/assets/video/bg.mp4" fetchpriority="high"></video>
+        <video poster="/mdiar/assets/img/poster.jpg" loop autoplay muted src="/mdiar/assets/video/bg.mp4" fetchpriority="high"></video>
         <?= $form ?>
     </section>
 
